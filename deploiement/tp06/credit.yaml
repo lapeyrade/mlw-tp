@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: credit
+  namespace: mlw-tp06
+spec:
+  replicas: 1
+  revisionHistoryLimit: 3
+  # Avec une seule réplique, Recreate rend la coupure de l'exercice observable.
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: credit
+  template:
+    metadata:
+      labels:
+        app: credit
+    spec:
+      containers:
+        - name: api
+          image: mlw-credit-tp06:a
+          imagePullPolicy: Never
+          ports:
+            - name: http
+              containerPort: 10000
+          env:
+            - name: TP01_API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: credit-api
+                  key: TP01_API_TOKEN
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 2
+            timeoutSeconds: 2
+            failureThreshold: 1
+          livenessProbe:
+            tcpSocket:
+              port: http
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 192Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: credit
+  namespace: mlw-tp06
+spec:
+  type: NodePort
+  selector:
+    app: credit
+  ports:
+    - port: 80
+      targetPort: http
+      nodePort: 30080

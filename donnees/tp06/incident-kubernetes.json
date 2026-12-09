@@ -1,0 +1,100 @@
+{
+  "avant": {
+    "etape": "avant",
+    "observe_le": "2026-12-09T00:15:17.560563+00:00",
+    "cluster": {
+      "deployment_uid": "8d84606f-951a-4e09-b774-9315b9e7650e",
+      "revision": "1",
+      "pod": "credit-75f77f9fd6-2zwz4",
+      "pod_uid": "bfec3aa7-156e-4b77-b1eb-44a7a39b1deb",
+      "phase_pod": "Running",
+      "pret": true,
+      "redemarrages": 0,
+      "image_id": "docker.io/library/import-2026-12-09@sha256:f1f53132a8bb60dabeff13925cc149c59b1d188378e49f15d755153d39f83200",
+      "chemin_sonde": "/health",
+      "destinations_pretes": 1,
+      "avertissements": [
+        "Readiness probe failed: Get \"http://10.244.0.5:10000/health\": dial tcp 10.244.0.5:10000: connect: connection refused"
+      ]
+    },
+    "api": {
+      "sante_http": 200,
+      "sante": {
+        "status": "ok",
+        "version_modele": "credit-v1"
+      },
+      "identite": {
+        "release": "A",
+        "modele_sha256": "16cd5ecd0b6871678bebae1bf1cd27a0a0ca4156268c2abdc6115a7b05f44bcf"
+      },
+      "scores": {
+        "DEMO-001": 22.5,
+        "DEMO-002": 13.0,
+        "DEMO-003": 52.3
+      },
+      "sans_jeton": 401,
+      "revenu_nul": 422
+    }
+  },
+  "incident": {
+    "etape": "incident",
+    "observe_le": "2026-12-09T00:15:34.001209+00:00",
+    "cluster": {
+      "deployment_uid": "8d84606f-951a-4e09-b774-9315b9e7650e",
+      "revision": "2",
+      "pod": "credit-6f6cf45898-pljqr",
+      "pod_uid": "cb9ed838-129d-47c3-bd1d-4c1c563108a2",
+      "phase_pod": "Running",
+      "pret": false,
+      "redemarrages": 0,
+      "image_id": "docker.io/library/import-2026-12-09@sha256:f1f53132a8bb60dabeff13925cc149c59b1d188378e49f15d755153d39f83200",
+      "chemin_sonde": "/pret-inconnu",
+      "destinations_pretes": 0,
+      "avertissements": [
+        "Readiness probe failed: Get \"http://10.244.0.6:10000/pret-inconnu\": dial tcp 10.244.0.6:10000: connect: connection refused",
+        "Readiness probe failed: HTTP probe failed with statuscode: 404"
+      ]
+    },
+    "api": {
+      "sante_http": null,
+      "transport": "RemoteProtocolError"
+    }
+  },
+  "reprise": {
+    "etape": "reprise",
+    "observe_le": "2026-12-09T00:15:37.786016+00:00",
+    "cluster": {
+      "deployment_uid": "8d84606f-951a-4e09-b774-9315b9e7650e",
+      "revision": "3",
+      "pod": "credit-75f77f9fd6-s2cgw",
+      "pod_uid": "a2bf5c24-5ad7-4727-b42b-7f45bc8d20af",
+      "phase_pod": "Running",
+      "pret": true,
+      "redemarrages": 0,
+      "image_id": "docker.io/library/import-2026-12-09@sha256:f1f53132a8bb60dabeff13925cc149c59b1d188378e49f15d755153d39f83200",
+      "chemin_sonde": "/health",
+      "destinations_pretes": 1,
+      "avertissements": [
+        "Readiness probe failed: Get \"http://10.244.0.7:10000/health\": dial tcp 10.244.0.7:10000: connect: connection refused"
+      ]
+    },
+    "api": {
+      "sante_http": 200,
+      "sante": {
+        "status": "ok",
+        "version_modele": "credit-v1"
+      },
+      "identite": {
+        "release": "A",
+        "modele_sha256": "16cd5ecd0b6871678bebae1bf1cd27a0a0ca4156268c2abdc6115a7b05f44bcf"
+      },
+      "scores": {
+        "DEMO-001": 22.5,
+        "DEMO-002": 13.0,
+        "DEMO-003": 52.3
+      },
+      "sans_jeton": 401,
+      "revenu_nul": 422
+    }
+  }
+}

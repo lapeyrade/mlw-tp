@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="608.87952pt" height="270.47952pt" viewBox="0 0 608.87952 270.47952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title>Le jeton accompagne la requête ; le serveur contrôle sa valeur avant de rendre le score</title>
+ <title>Le jeton accompagne la requête ; le serveur contrôle sa valeur avant de rendre le score</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Le jeton accompagne la requête ; le serveur contrôle sa valeur avant de rendre le score</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 270.47952 
+L 608.87952 270.47952 
+L 608.87952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 94.055933 231.179573 
+L 94.055933 46.679933 
+" clip-path="url(#p6a2672f179)" style="fill: none; stroke-dasharray: 1.4,2.31; stroke-dashoffset: 0; stroke: #687887; stroke-width: 1.4"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 503.135597 231.179573 
+L 503.135597 46.679933 
+" clip-path="url(#p6a2672f179)" style="fill: none; stroke-dasharray: 1.4,2.31; stroke-dashoffset: 0; stroke: #687887; stroke-width: 1.4"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="94.055933" y="26.278115" transform="rotate(-0 94.055933 26.278115)">Client Python</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="503.135597" y="26.278115" transform="rotate(-0 503.135597 26.278115)">API du participant</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 96.056513 86.039856 
+Q 298.597551 86.039856 499.014324 86.039856 
+" style="fill: none; stroke: #395f8c; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 493.814324 83.439856 
+L 499.014324 86.039856 
+L 493.814324 88.639856 
+z
+" style="fill: #395f8c; stroke: #395f8c; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #395f8c" x="298.595765" y="76.263292" transform="rotate(-0 298.595765 76.263292)">POST /predict</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="298.595765" y="100.852342" transform="rotate(-0 298.595765 100.852342)">En-tête : Authorization: Bearer &lt;jeton&gt;</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #08776e" transform="translate(461.17207 141.67642)">Compare avec</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #08776e" transform="translate(454.781445 153.678374)">TP01_API_TOKEN</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 501.135016 191.81965 
+Q 298.593979 191.81965 98.177206 191.81965 
+" style="fill: none; stroke: #08776e; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 103.377206 194.41965 
+L 98.177206 191.81965 
+L 103.377206 189.21965 
+z
+" style="fill: #08776e; stroke: #08776e; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #08776e" x="298.595765" y="182.043085" transform="rotate(-0 298.595765 182.043085)">HTTP 200 si le jeton et le dossier sont valides</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="298.595765" y="206.632136" transform="rotate(-0 298.595765 206.632136)">Corps JSON : identifiant, score et version du modèle</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6a2672f179">
+   <rect x="12.24" y="12.24" width="584.39952" height="245.99952"/>
+  </clipPath>
+ </defs>
+</svg>

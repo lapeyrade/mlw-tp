@@ -1,0 +1,120 @@
+[
+  {
+    "nom": "cal-1",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "cal-2",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "cal-3",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "cal-4",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "cal-5",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "cal-6",
+    "lot": "calibration",
+    "boites": []
+  },
+  {
+    "nom": "portrait-a",
+    "lot": "validation",
+    "boites": [
+      [
+        200,
+        179,
+        369,
+        350
+      ]
+    ]
+  },
+  {
+    "nom": "portrait-b",
+    "lot": "validation",
+    "boites": [
+      [
+        380,
+        241,
+        525,
+        417
+      ]
+    ]
+  },
+  {
+    "nom": "lointain",
+    "lot": "validation",
+    "boites": [
+      [
+        486,
+        371,
+        522,
+        408
+      ]
+    ]
+  },
+  {
+    "nom": "sombre",
+    "lot": "validation",
+    "boites": [
+      [
+        63,
+        354,
+        132,
+        437
+      ]
+    ]
+  },
+  {
+    "nom": "duo",
+    "lot": "validation",
+    "boites": [
+      [
+        100,
+        134,
+        192,
+        227
+      ],
+      [
+        412,
+        333,
+        476,
+        411
+      ]
+    ]
+  },
+  {
+    "nom": "miniature",
+    "lot": "validation",
+    "boites": [
+      [
+        200,
+        459,
+        225,
+        489
+      ]
+    ]
+  },
+  {
+    "nom": "fond-clair",
+    "lot": "validation",
+    "boites": []
+  },
+  {
+    "nom": "fond-sombre",
+    "lot": "validation",
+    "boites": []
+  }
+]

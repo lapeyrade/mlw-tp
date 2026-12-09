@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="267" viewBox="0 0 920 267" role="img" aria-labelledby="title desc">
+  <title id="title">Trois réponses attendues pour POST /predict</title>
+  <desc id="desc">Avec jeton et dossier valides, le service répond 200. Sans jeton avec dossier valide, il répond 401. Avec un jeton valide et des données hors contrat, il répond 422.</desc>
+  <rect width="920" height="267" fill="#f6f7f5"/>
+  <g font-family="Arial, sans-serif" fill="#183842">
+    <text x="44" y="52" font-size="28" font-weight="700">Trois réponses attendues</text>
+    <text x="44" y="83" font-size="16">On change un seul élément de POST /predict à la fois.</text>
+    <path d="M71 128H847" stroke="#b2c1bf" stroke-width="2"/>
+    <circle cx="159" cy="128" r="6" fill="#0d685e"/>
+    <circle cx="459" cy="128" r="6" fill="#945319"/>
+    <circle cx="759" cy="128" r="6" fill="#945319"/>
+    <g text-anchor="middle">
+      <text x="159" y="169" font-size="28" font-weight="700" fill="#0d685e">200</text>
+      <text x="159" y="196" font-size="16" font-weight="700">Prédiction reçue</text>
+      <text x="159" y="220" font-size="15">Jeton et dossier valides</text>
+      <text x="459" y="169" font-size="28" font-weight="700" fill="#945319">401</text>
+      <text x="459" y="196" font-size="16" font-weight="700">Accès refusé</text>
+      <text x="459" y="220" font-size="15">Jeton absent, dossier valide</text>
+      <text x="759" y="169" font-size="28" font-weight="700" fill="#945319">422</text>
+      <text x="759" y="196" font-size="16" font-weight="700">Données rejetées</text>
+      <text x="759" y="220" font-size="15">Jeton valide, dossier hors contrat</text>
+    </g>
+  </g>
+</svg>

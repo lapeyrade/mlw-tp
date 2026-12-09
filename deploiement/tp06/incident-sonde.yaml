@@ -1,0 +1,9 @@
+# Patch stratégique. Un seul champ fonctionnel change dans la révision du Pod.
+spec:
+  template:
+    spec:
+      containers:
+        - name: api
+          readinessProbe:
+            httpGet:
+              path: /pret-inconnu
