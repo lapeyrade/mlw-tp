@@ -88,6 +88,61 @@ Le message attendu est `Hello from Docker!`. Sur une VM Windows, si WSL 2
 signale que la virtualisation est indisponible, signalez-le au formateur.
 [Installation de Docker Desktop sous Windows](https://docs.docker.com/desktop/setup/install/windows-install/)
 
+### macOS
+
+Dans **menu Apple () > À propos de ce Mac**, vérifiez la puce et la version
+de macOS. Pour exécuter les notebooks en local, le paquet ONNX Runtime du
+projet exige une puce **Apple Silicon** et **macOS 14 ou ultérieur**.
+Sur un Mac Intel ou un macOS plus ancien, utilisez la VM Linux de formation.
+Cette dépendance est installée par `uv sync --locked` dès le premier TP.
+
+**Pour commencer le TP01**, ouvrez Terminal et tapez `brew --version`.
+Si la commande est introuvable, installez [Homebrew](https://brew.sh/)
+avec la commande suivante. À la fin, exécutez les commandes affichées sous
+**Next steps** pour rendre `brew` disponible dans votre terminal.
+
+```sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Installez Git et uv. Si VS Code est déjà installé, vous pouvez sauter la
+deuxième commande.
+
+```sh
+brew install git uv
+brew install --cask visual-studio-code
+code --version
+```
+
+Si `code` est introuvable, ouvrez VS Code depuis Applications, appuyez sur
+**Cmd + Maj + P**, cherchez `Shell Command` et choisissez **Install 'code'
+command in PATH**. Rouvrez Terminal. Passez ensuite à
+[Démarrer en local](#démarrer-en-local) pour cloner le dépôt, installer
+Python 3.13 et sélectionner le noyau du notebook.
+
+**Pour le TP05**, installez Docker Desktop, puis lancez-le.
+
+```sh
+brew install --cask docker-desktop
+open -a Docker
+```
+
+Terminez la configuration dans Docker Desktop. Quand le moteur est démarré,
+exécutez `docker run --rm hello-world` dans Terminal. Le message
+`Hello from Docker!` confirme que vous pouvez lancer un conteneur.
+
+**Pour le TP06**, gardez Docker Desktop ouvert. Installez `kind` pour créer
+le cluster local et `kubectl` pour lui envoyer des commandes.
+
+```sh
+brew install kind
+command -v kubectl >/dev/null || brew install kubectl
+kind version
+kubectl version --client
+```
+
+Le [guide TP06b](TP06b-guide-kubernetes.md) indique quand créer le cluster.
+
 ### Linux (Ubuntu ou Debian)
 
 Dans un terminal Bash, installez Git et uv.
@@ -140,7 +195,7 @@ git clone https://github.com/lapeyrade/mlw-tp.git
 cd mlw-tp
 ```
 
-1. Sur Windows comme sur Linux, ouvrez un terminal dans le dossier contenant
+1. Sur Windows, macOS ou Linux, ouvrez un terminal dans le dossier contenant
    `pyproject.toml`. Vérifiez Git et uv, puis installez les extensions Microsoft.
 
    ```sh
